@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Eventify - Plan and book your memorable events with ease.">
+    <title>Eventify - Event Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Eventify</h1>
+        <p>Make Every Moment Unforgettable</p>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#booking">Book Event</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Celebrate Your Special Moments With Us</h2>
+                <p>We make your weddings, birthdays and celebrations unforgettable.</p>
+                <a href="#booking" class="primary-btn">Book Your Event</a>
+            </div>
+        </section>
+
+        <section id="booking">
+            <h2>Event Booking</h2>
+            <p class="section-description">Tell us about your event and get an instant price estimate.</p>
+
+            <div class="booking-container">
+                <form id="bookingForm">
+
+                    <h3>Customer Details</h3>
+
+                    <label for="customerName">Full Name</label>
+                    <input type="text" id="customerName" placeholder="Enter your name" required>
+
+                    <label for="customerEmail">Email Address</label>
+                    <input type="email" id="customerEmail" placeholder="Enter your email" required>
+
+                    <label for="customerPhone">Phone Number</label>
+                    <input type="tel" id="customerPhone" placeholder="10 digit mobile number" pattern="[0-9]{10}" maxlength="10" required>
+
+                    <h3>Event Details</h3>
+
+                    <label for="eventType">Select Event</label>
+                    <select id="eventType" required>
+                        <option value="wedding">Wedding</option>
+                        <option value="birthday">Birthday</option>
+                        <option value="engagement">Engagement</option>
+                        <option value="corporate">Corporate</option>
+                        <option value="baby">Baby Shower</option>
+                    </select>
+
+                    <div class="event-preview">
+                        <img src="wedding.jpg" id="eventImage" alt="Wedding decoration">
+                    </div>
+
+                    <label for="eventDate">Event Date</label>
+                    <input type="date" id="eventDate" required>
+
+                    <label for="eventLocation">Event Location</label>
+                    <input type="text" id="eventLocation" placeholder="Enter event location" required>
+
+                    <label for="guests">Number of Guests</label>
+                    <input type="number" id="guests" min="1" max="10000" placeholder="Enter guest count" required>
+
+                    <h3>Dining Preferences</h3>
+
+                    <label for="dining">Select Dining Type</label>
+                    <select id="dining">
+                        <option value="veg">Vegetarian</option>
+                        <option value="nonveg">Non-Vegetarian</option>
+                        <option value="both">Both</option>
+                    </select>
+
+                    <h3>Price Details</h3>
+
+                    <div class="price-box">
+                        <p>Decoration: <span id="decorationPrice">₹15,000</span></p>
+                        <p>Dining: <span id="diningPrice">₹0</span></p>
+                        <p class="total-price">Total: <span id="totalPrice">₹15,000</span></p>
+                    </div>
+
+                    <button type="submit" class="primary-btn">Confirm Booking</button>
+
+                </form>
+
+                <div id="bookingSummary" class="summary" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Eventify</h2>
+            <p>Eventify helps customers plan memorable events with creative decoration, dining arrangements and personalized booking options.</p>
+
+            <div class="features">
+                <div class="feature-card">
+                    <h3>Creative Decoration</h3>
+                    <p>Beautiful event decoration for every occasion.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Quality Dining</h3>
+                    <p>Flexible dining options for your guests.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Easy Booking</h3>
+                    <p>Simple booking and instant price estimation.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <form id="contactForm">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName" required>
+
+                <label for="contactEmail">Your Email</label>
+                <input type="email" id="contactEmail" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" required></textarea>
+
+                <button type="submit" class="primary-btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Eventify. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
